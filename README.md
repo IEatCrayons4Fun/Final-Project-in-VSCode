@@ -37,3 +37,6 @@ Chat Sentinel is an abusive-content scanner for chat logs, built with Python and
 - Python
 - Gradio
 - `requests` (for fetching logs from a URL)
+## Requierments 
+- gradio>=6.0
+- requests>=2.32
